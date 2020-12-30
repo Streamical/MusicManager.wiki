@@ -1,1 +1,10 @@
+ifndef::imagesdir[]
+:imagesdir: ./images
+endif::[]
+
+[[sec:home]]
+= Home
+
 Welcome to the MusicManager wiki!
+
+Documentation will be added here - given there's time to document anything...
