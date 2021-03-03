@@ -4,7 +4,7 @@ Version 0.0.0.1, 03.03.2021
 :sectnums:
 :toc:
 :toclevels: 4
-:toc-title: Inhaltsverzeichnis
+:toc*title: Inhaltsverzeichnis
                                                                     
 :description: Dokumentation für den Streamical MusicManager
 :keywords: AsciiDoc                                                 
@@ -19,38 +19,38 @@ Dokumentation folgt
 == Zu speichernde Daten
 
 * Release (Album) [AlbumObject]
--- ID
--- Albumtitle
--- Artists
----[ArtistObject]
----- ID
----- ArtistName
--- Cover Image
--- Genres
---- [GenreObject]
----- Genretext
----- Subgenretext
--- Releasedate
--- Songs
----[SongObject]
------ ID
------ Songtitle
------ Artists
------- [ArtistObject]
-------- ID
-------- ArtistName
------ Audiofile
------ Genres
------- [GenreObject]
-------- Genretext
-------- Subgenretext
------ LicenseID
+** ID
+** Albumtitle
+** Artists
+***[ArtistObject]
+**** ID
+**** ArtistName
+** Cover Image
+** Genres
+*** [GenreObject]
+**** Genretext
+**** Subgenretext
+** Releasedate
+** Songs
+***[SongObject]
+***** ID
+***** Songtitle
+***** Artists
+****** [ArtistObject]
+******* ID
+******* ArtistName
+***** Audiofile
+***** Genres
+****** [GenreObject]
+******* Genretext
+******* Subgenretext
+***** LicenseID
 
 * License
--- ID
--- Licensor
--- Licensee
--- LicenseArchiveFile
+** ID
+** Licensor
+** Licensee
+** LicenseArchiveFile
 
 
 
