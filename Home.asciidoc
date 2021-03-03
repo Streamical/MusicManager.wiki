@@ -19,6 +19,7 @@ Dokumentation folgt
 == Zu speichernde Daten
 
 * Release (Album) [AlbumObject]
+//-
 -- ID
 -- Albumtitle
 -- Artists
