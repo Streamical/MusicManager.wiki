@@ -22,7 +22,7 @@ Dokumentation folgt
 ** ID
 ** Albumtitle
 ** Artists
-***[ArtistObject]
+*** [ArtistObject]
 **** ID
 **** ArtistName
 ** Cover Image
@@ -32,7 +32,7 @@ Dokumentation folgt
 **** Subgenretext
 ** Releasedate
 ** Songs
-***[SongObject]
+*** [SongObject]
 ***** ID
 ***** Songtitle
 ***** Artists
